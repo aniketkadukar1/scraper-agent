@@ -41,9 +41,18 @@ def resolve_api_key() -> str | None:
     return st.session_state.get("manual_api_key")
 
 
+def resolve_model() -> str:
+    try:
+        if "MODEL_NAME" in st.secrets:
+            return st.secrets["MODEL_NAME"]
+    except Exception:
+        pass
+    return os.environ.get("MODEL_NAME", DEFAULT_MODEL)
+
+
 @st.cache_resource(show_spinner=False)
-def get_agent(api_key: str) -> Agent:
-    return Agent(api_key=api_key, model=DEFAULT_MODEL)
+def get_agent(api_key: str, model: str) -> Agent:
+    return Agent(api_key=api_key, model=model)
 
 
 def render_tool_trace(tool_calls: list[dict]) -> None:
@@ -123,6 +132,7 @@ def main() -> None:
     pending_prompt = st.session_state.pop("pending_prompt", None)
     prompt = st.chat_input("Ask about a product, e.g. 'What do people think of the Kong toy?'")
     prompt = prompt or pending_prompt
+    prompt = prompt.strip() if prompt else prompt
 
     if not prompt:
         return
@@ -134,7 +144,7 @@ def main() -> None:
     with st.chat_message("assistant"):
         with st.spinner("Looking that up..."):
             try:
-                agent = get_agent(api_key)
+                agent = get_agent(api_key, resolve_model())
                 history = [
                     {"role": m["role"], "content": m["content"]}
                     for m in st.session_state.messages

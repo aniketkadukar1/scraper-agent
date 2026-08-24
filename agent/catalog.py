@@ -9,13 +9,16 @@ lightweight fuzzy match, and flags ambiguity instead of silently guessing.
 from __future__ import annotations
 
 import json
+import os
 import re
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
-DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "products.json"
+DATA_PATH = Path(
+    os.environ.get("CACHE_PATH") or (Path(__file__).resolve().parent.parent / "data" / "products.json")
+)
 
 # How much better the best match needs to be than the runner-up before we
 # commit to it automatically, rather than asking the caller to disambiguate.
@@ -72,6 +75,14 @@ def resolve_product(query: str) -> dict[str, Any]:
     ``{"not_found": True, "available": [...]}`` so the calling tool can hand
     the LLM enough context to ask the user to clarify instead of guessing.
     """
+    # An exact match on a product's full name is unambiguous by definition,
+    # even if a same-brand sibling product's name scores nearly as high on
+    # the fuzzy path below (e.g. two products differing only in flavor).
+    query_norm = _normalize(query)
+    exact_name_matches = [p for p in load_products() if _normalize(p["name"]) == query_norm]
+    if len(exact_name_matches) == 1:
+        return {"match": exact_name_matches[0]}
+
     matches = find_matches(query)
     if not matches or matches[0][0] < _MIN_SCORE:
         return {"not_found": True, "available": [p["name"] for p in load_products()]}

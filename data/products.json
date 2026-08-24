@@ -5,14 +5,20 @@
     "brand": "Black Hawk",
     "category": "Dog Food",
     "description": "Black Hawk Lamb & Rice Holistic Adult Formula is designed to meet the AAFCO standards for growth and maintenance of dogs, which ensures your pet has the correct nutrients, vitamins and minerals. This formula includes blueberries - known to have natural antioxidant properties; dandelion - rich in magnesium, potassium and calcium; and rosemary - can assist with new hair growth and may reduce bad breath. Black Hawk Lamb & Rice Adult Formula is high in energy, protein and fat, and is suitable for small to large breed dogs. It is ideal for all life stages. Lamb is easily digested, therefore a great diet for dogs with sensitive stomachs. Often used by working dogs, greyhounds, sled dogs, agility etc. Made in Australia.",
+    "specs": {
+      "Advice Care": "In addition to food, always make sure fresh water is available",
+      "Feeding Guide": "When introducing Black Hawk into your dogs diet for the first time, do so gradually over a few days. Feeding amounts may vary by breed, activity level, temperament and climate.",
+      "Breed": "All Breeds",
+      "Nutrition Grade": "Premium"
+    },
     "size": "20kg",
     "url": "https://www.petbarn.com.au/p/black-hawk-lamb-rice-adult-dog-food/127959",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/2/127959_original-adult-lamb-n-rice_20KG_1.jpg?optimize=medium&fit=bounds&height=120&width=120",
     "price_regular_aud": 200.99,
     "price_member_aud": 142.0,
     "currency": "AUD",
-    "rating_value": 4.794,
-    "rating_count": 1238,
+    "rating_value": 4.7888,
+    "rating_count": 1212,
     "reviews": [
       {
         "id": "1172534489",
@@ -109,6 +115,42 @@
         "recommended": true,
         "verified_purchase": true,
         "helpful_votes": 1
+      },
+      {
+        "id": "1227934834",
+        "rating": 5,
+        "title": "For the fussy eater",
+        "text": "My dog is so very fussy so when the usual dry dog food was out of stock, we tried this and there was no problem in changing.   Perhaps a little bit eager with this one",
+        "author": "Shar Pei",
+        "location": "Warwick",
+        "date": "2026-08-21T21:15:23.000+00:00",
+        "recommended": true,
+        "verified_purchase": true,
+        "helpful_votes": 0
+      },
+      {
+        "id": "1227891446",
+        "rating": 5,
+        "title": "Blackhawk for ever.",
+        "text": "I have always feed Blackhawk and would never consider using anything else for my best friend.",
+        "author": "Dermot",
+        "location": "Dunedin",
+        "date": "2026-08-21T08:02:59.000+00:00",
+        "recommended": true,
+        "verified_purchase": false,
+        "helpful_votes": 0
+      },
+      {
+        "id": "1227885442",
+        "rating": 5,
+        "title": "Fab food",
+        "text": "My girls love it \nIt’s makes them healthy happy girls",
+        "author": "JessieSGRT",
+        "location": "Yeppoon QLD",
+        "date": "2026-08-21T07:20:56.000+00:00",
+        "recommended": true,
+        "verified_purchase": false,
+        "helpful_votes": 0
       },
       {
         "id": "1227548983",
@@ -217,45 +259,26 @@
         "recommended": true,
         "verified_purchase": false,
         "helpful_votes": 0
-      },
-      {
-        "id": "1225099502",
-        "rating": 5,
-        "title": "Great quality and taste",
-        "text": "I bought it every month. To be honest, my dog is very picky, I have to keep changing food before. But my dog loves this Black Hawk dry food. I have been feeding him for 6 months.",
-        "author": "Chris",
-        "location": "Sydney",
-        "date": "2026-07-17T04:40:43.000+00:00",
-        "recommended": true,
-        "verified_purchase": false,
-        "helpful_votes": 0
-      },
-      {
-        "id": "1225001768",
-        "rating": 5,
-        "title": "Great food",
-        "text": "My golden retriever loves this, she's been eating black hawk since she was a puppy.",
-        "author": "Trace",
-        "location": "Adelaide",
-        "date": "2026-07-15T22:35:54.000+00:00",
-        "recommended": true,
-        "verified_purchase": false,
-        "helpful_votes": 0
-      },
-      {
-        "id": "1224391903",
-        "rating": 5,
-        "title": "Blackhawk adult dog food",
-        "text": "Our border collie loves her blackhawk food.",
-        "author": "JJen",
-        "location": null,
-        "date": "2026-07-10T09:00:24.000+00:00",
-        "recommended": true,
-        "verified_purchase": true,
-        "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:39.312564+00:00"
+    "review_stats": {
+      "avg_rating": 4.83,
+      "review_count": 683,
+      "pct_recommend": 97,
+      "rating_histogram": {
+        "5": 611,
+        "4": 47,
+        "3": 12,
+        "1": 7,
+        "2": 6
+      },
+      "secondary_ratings": {
+        "Petsatisfaction": 4.76,
+        "Quality": 4.81,
+        "Value": 4.45
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:35.354700+00:00"
   },
   {
     "id": "127958",
@@ -263,6 +286,12 @@
     "brand": "Black Hawk",
     "category": "Dog Food",
     "description": "Black Hawk Chicken & Rice Holistic Adult Formula is designed to meet the AAFCO standards for growth and maintenance of dogs, ensuring your dog has the correct nutrients, vitamins and minerals for optimal health.  This formula includes chicken meal  lower in protein and fat, while also highly nutritious; brown rice  a complex carbohydrate and high in B vitamins; chicken fat  a high quality source of essential fatty acids and energy. Black Hawk Chicken & Rice Adult Formula is low in energy, protein and fat.    Suitable for breeds who function better with lower protein and fat in their diets. Ideal for all life stages.    Our story is real, and simple  every ingredient matters. Everything we do, every product we make, is all about making sure your pet gets everything they need, and nothing they don't. Real meat, real veggies. No fillers, no nasties. Nothing but the best for our besties.   • 22% protein, 12% fat  • 100% Australian made  • Made with emu oil  • No artificial colours or flavours",
+    "specs": {
+      "Advice Care": "In addition to food, always make sure fresh water is available",
+      "Feeding Guide": "When introducing Black Hawk into your dogs diet for the first time, do so gradually over a few days. Feeding amounts may vary by breed, activity level, temperament and climate.",
+      "Breed": "All Breeds",
+      "Nutrition Grade": "Premium"
+    },
     "size": "20kg",
     "url": "https://www.petbarn.com.au/p/black-hawk-chicken-rice-adult-dog-food/127958",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/2/127958_BH_original-adult-chicken-n-rice_20KG-1.jpg?optimize=medium&fit=bounds&height=120&width=120",
@@ -513,7 +542,24 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:41.489302+00:00"
+    "review_stats": {
+      "avg_rating": 4.83,
+      "review_count": 378,
+      "pct_recommend": 98,
+      "rating_histogram": {
+        "5": 339,
+        "4": 28,
+        "1": 6,
+        "3": 4,
+        "2": 1
+      },
+      "secondary_ratings": {
+        "Value": 4.58,
+        "Petsatisfaction": 4.82,
+        "Quality": 4.82
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:37.988238+00:00"
   },
   {
     "id": "29371",
@@ -521,14 +567,20 @@
     "brand": "ROYAL CANIN",
     "category": "Dog Food",
     "description": "ROYAL CANIN Medium Adult is a nutritionally complete and balanced formula specially designed to meet your medium dogs particular needs and support them throughout their adult years. This diet is for medium dogs that weigh between 11 and 25kg and are over 12 months old. Consistent exercise is essential for medium dogs to maintain proper muscle tone, and this formula includes high-quality protein to help preserve muscle mass. Their energetic lifestyles expose medium-sized dogs to environmental elements that may weaken their immune system. \r\n\r\nThis kibble contains prebiotics and a blend of vitamins, including vitamins C and E, to help support their natural defences. Medium adult dogs need specific nutrients to help support their overall health. Including a balanced mix of highly digestible nutrients, this kibble helps to support optimal absorption, helping your dog stay healthy and vibrant. \r\nWe've tailored the shape and size of our kibble to suit your medium dog's unique jaw and their eating behaviours, helping encourage your dog to chew their food thoroughly. \r\n\r\nOur team of scientists create formulas tailored to your medium-sized dog's specific nutritional needs, using high-quality nutrients and keeping sustainability in mind.\r\n\r\n\r\nPlease Note: ROYAL CANIN takes pride in ensuring the scientific reliability of all product information. The information in this product listing was true and accurate at the time of publication. However, please note that from time to time, for example due to ingredient availability or a change in sourcing factory within our global factory network for the purpose of ongoing supply, it is necessary to make product changes at short notice, and there may be some delays in updating the information in our product materials.",
+    "specs": {
+      "Advice Care": "For adult medium breed dogs (from 11 to 25 kg). Over 12 months old. We recommend fresh water is always available as part of a healthy balanced diet.",
+      "Health Condition Dietary": "MUSCLE MASS SUPPORTu003cbru003er Contributes to maintaining muscle mass with an adapted high-quality protein content.u003cbru003eu003cbru003er r NATURAL DEFENCESu003cbru003er Helps support dogs natural defences, thanks particularly to a vitamin blend (including vitamins C and E) and prebiotics.u003cbru003eu003cbru003er r OPTIMAL HEALTH SUPPORTu003cbru003er Contains vitamins and highly digestible nutrients for maximal absorption.u003cbru003eu003cbru003er r ADAPTED KIBBLE SIZEu003cbru003er Adapted to encourage chewing.u003cbru003eu003cbru003e",
+      "Breed": "Kelpie, Medium, Australian Shepherd",
+      "Nutrition Grade": "Superior"
+    },
     "size": "15kg",
     "url": "https://www.petbarn.com.au/p/royal-canin-medium-adult-dog-food/29371",
     "image": "https://www.petbarn.com.au/media/catalog/product/2/9/29371_RC-DF-ADT-MED-15kg_1.jpg?optimize=medium&fit=bounds&height=120&width=120",
     "price_regular_aud": 233.99,
     "price_member_aud": 142.0,
     "currency": "AUD",
-    "rating_value": 4.8376,
-    "rating_count": 303,
+    "rating_value": 4.8333,
+    "rating_count": 312,
     "reviews": [
       {
         "id": "1166937971",
@@ -771,7 +823,22 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:43.893600+00:00"
+    "review_stats": {
+      "avg_rating": 4.82,
+      "review_count": 143,
+      "pct_recommend": 99,
+      "rating_histogram": {
+        "5": 124,
+        "4": 12,
+        "3": 7
+      },
+      "secondary_ratings": {
+        "Petsatisfaction": 4.79,
+        "Value": 4.4,
+        "Quality": 4.85
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:40.808137+00:00"
   },
   {
     "id": "139580",
@@ -779,6 +846,13 @@
     "brand": "Taste Of The Wild",
     "category": "Dog Food",
     "description": "Taste of the Wild formulas are based on your dog's ancestral diet to provide high quality, balanced nutrition that satisfies his instinctual cravings for natural ingredients. This natural grain free dry food is formulated using fish protein and sweet potato making it an option for dogs who may have sensitivities to other protein sources or grains. Pacific Stream contains real smoked salmon and is supplemented with high quality fruits and vegetables, including blueberries and raspberries to provide a natural source of antioxidants for immune support. With the addition of dried chicory root to promote the healthy digestion and omega 3 & 6 fatty acids for skin and coat health.\r\n\r\nFeatures & benefits\r\n  •   Sustainably Sourced Salmon: Salmon, the number one ingredient in this formula, provides high-quality protein and omega fatty acids for skin and coat health. To help promote sustainable fishing, we use a blend of wild-caught and farmed salmon.\r\n  •   Species Specific Probiotics: Healthy digestive and immune systems are vital to the overall health of your pet. Our proprietary K9 Strain Probiotics are developed specifically for dogs and added after the cooking process to ensure viability. Each pound of Taste of the Wild provides 80 million live, active cultures that help support healthy digestive and immune systems.\r\n  •   Ideal For Adult Dogs: This recipe is specifically designed to provide complete nutrition and help maintain the sleek condition of good health for your adult dog.\r\n  •   Egg-Free: This formula is made without eggs or egg products, which may be suitable for dogs who have a sensitivity to eggs.\r\n  •   Dried Chicory Root: This source of prebiotic fiber provides fuel for the beneficial probiotic bacteria in the digestive system.\r\n  •   Antioxidants: Vegetables, legumes and fruits, including sweet potatoes, tomatoes, blueberries and raspberries, provide nutrients that help support your dog's overall well-being while guaranteed levels of zinc, selenium and vitamin E support the immune system.\r\n  •   Taste of the wild Pacific Stream Canine Recipe is formulated to meet the nutritional levels established by the AAFCO Dog Food Nutrient Profiles for maintenance.",
+    "specs": {
+      "Advice Care": "Remember to have clean, fresh water available for your companion at all times. Store in a cool dry place, protect from moisture.",
+      "Feeding Guide": "See back of packaging",
+      "Health Condition Dietary": "For adult dog maintenance",
+      "Breed": "All Breeds",
+      "Nutrition Grade": "Superior"
+    },
     "size": "12.2kg",
     "url": "https://www.petbarn.com.au/p/taste-of-the-wild-pacific-stream-adult-dog-food/139580",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/3/139580_TTW-DF-ADT-PCFSTRM-12.png?optimize=medium&fit=bounds&height=120&width=120",
@@ -1029,7 +1103,23 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:46.660793+00:00"
+    "review_stats": {
+      "avg_rating": 4.78,
+      "review_count": 110,
+      "pct_recommend": 98,
+      "rating_histogram": {
+        "5": 91,
+        "4": 15,
+        "3": 3,
+        "2": 1
+      },
+      "secondary_ratings": {
+        "Quality": 4.87,
+        "Value": 4.17,
+        "Petsatisfaction": 4.77
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:43.234417+00:00"
   },
   {
     "id": "30295",
@@ -1037,6 +1127,10 @@
     "brand": "ROYAL CANIN",
     "category": "Cat Food",
     "description": "Royal Canin Indoor is designed for cats living indoors (aged 1 to 10 years). The Royal Canin Cat Food Range offers innovation and nutritional precision for your cat's health.",
+    "specs": {
+      "Advice Care": "Remember to have clean, fresh water available for your cat at all times.",
+      "Health Condition Dietary": "Balanced and complete feed for adult cats over 1 year old, living indoors"
+    },
     "size": "4kg",
     "url": "https://www.petbarn.com.au/p/royal-canin-feline-indoor-cat-food/30295",
     "image": "https://www.petbarn.com.au/media/catalog/product/2/9/29357_n_royal-canin-feline-indoor-cat-food_5.jpg?optimize=medium&fit=bounds&height=120&width=120",
@@ -1287,7 +1381,23 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:48.782034+00:00"
+    "review_stats": {
+      "avg_rating": 4.88,
+      "review_count": 362,
+      "pct_recommend": 100,
+      "rating_histogram": {
+        "5": 326,
+        "4": 29,
+        "3": 6,
+        "1": 1
+      },
+      "secondary_ratings": {
+        "Petsatisfaction": 4.87,
+        "Value": 4.6,
+        "Quality": 4.93
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:46.123278+00:00"
   },
   {
     "id": "140227",
@@ -1295,6 +1405,13 @@
     "brand": "Hill's Science Diet",
     "category": "Cat Food",
     "description": "Hill's Science Diet Adult Sensitive Stomach & Skin Chicken & Rice Recipe dry cat food is science-backed nutrition that is specially formulated to nourish healthy pets who are prone to occasional digestive upsets and support healthy skin. This highly digestible formula for sensitive stomachs uses prebiotic fibre to fuel gut bacteria and support a balanced microbiome. In addition, this dry cat food is made with natural ingredients with added vitamins, minerals and amino acids. This food is an excellent source of vitamin E and Omega-6 fatty acids, nourishing the cat's skin and helping to maintain a healthy, shiny fur. This food is packed with a powerful combination of clinically proven antioxidants, including vitamins C and E, to support a healthy immune system. This nutrition is formulated with decades of cutting-edge research to be a great-tasting meal for adult cats.",
+    "specs": {
+      "Advice Care": "Not recommended for kittens, pregnant or nursing cats. During pregnancy or nursing, cats should be switched to: Science Diet Kitten Healthy Development Original or Science Diet Kitten Indoor.",
+      "Feeding Guide": "These amounts are a starting point only and should be adjusted to maintain proper weight. When feeding this food for the first time, mix increasing amounts of the pets new food with decreasing amounts of the old food over a 7-day",
+      "Health Condition Dietary": "Adult cats 1 - 6 years of age with sensitive stomachs and/or skin.u0026nbsp;",
+      "Breed": "All Breeds",
+      "Nutrition Grade": "Superior"
+    },
     "size": "7kg",
     "url": "https://www.petbarn.com.au/p/hill-s-science-diet-sensitive-stomach-skin-adult-cat-food/140227",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/4/140227_SD_CF_SENS_ST_SKN_7kg_1.jpg?optimize=medium&fit=bounds&height=120&width=120",
@@ -1339,6 +1456,42 @@
         "recommended": true,
         "verified_purchase": true,
         "helpful_votes": 1
+      },
+      {
+        "id": "278909760",
+        "rating": 4,
+        "title": "Dry Cat Food",
+        "text": "[This review was collected as part of a promotion.] I liked the size of the dry food and also the shape of the dry food.\r\nMy cat definitely seemed to like it as they picked out this dry food and ate before their old dry food.",
+        "author": "Sandy9",
+        "location": "Australia",
+        "date": "2026-08-14T12:13:04.000+00:00",
+        "recommended": true,
+        "verified_purchase": false,
+        "helpful_votes": 0
+      },
+      {
+        "id": "278845590",
+        "rating": 4,
+        "title": "Hill's Science Diet Sensitive food",
+        "text": "[This review was collected as part of a promotion.] My kitty kat loved her food. Sometimes she would decline and not eat much. Though majority of the time she has happily eaten the cat food so I think she likes it. \r\nMy other late cat loved it a lot.",
+        "author": "Nikki5",
+        "location": "Australia",
+        "date": "2026-08-12T12:40:11.000+00:00",
+        "recommended": true,
+        "verified_purchase": false,
+        "helpful_votes": 0
+      },
+      {
+        "id": "278840446",
+        "rating": 5,
+        "title": "Hill’s Science Diet Sensitive Skin & Sto",
+        "text": "[This review was collected as part of a promotion.] i noticed a improvement of both cats health. Digestive issues become less frequent with fewer upset stomach and consistent litter box.\r\nIt contains highly digestible ingredients to support digestive health, making a a great choice.\r\nBoth cats genuinely enjoyed the taste which made the transition very easy. \r\nthe only downside is the Price more expensive then some other brands but you get what you pay for.\r\noverall a high quality cat food highly recommend",
+        "author": "nunga10",
+        "location": "Australia",
+        "date": "2026-08-12T05:54:59.000+00:00",
+        "recommended": true,
+        "verified_purchase": false,
+        "helpful_votes": 0
       },
       {
         "id": "278840265",
@@ -1507,45 +1660,26 @@
         "recommended": true,
         "verified_purchase": false,
         "helpful_votes": 0
-      },
-      {
-        "id": "277473891",
-        "rating": 5,
-        "title": "Great food",
-        "text": "[This review was collected as part of a promotion.] My cats coat has never looked better , his tummy has been much better and he loves the food , it’s also much easier for him to eat as it’s smaller bits rather than bigger ones . As it’s a great quality feed you don’t need to feed as much",
-        "author": "Toyah3",
-        "location": "Australia",
-        "date": "2026-06-24T03:33:04.000+00:00",
-        "recommended": true,
-        "verified_purchase": false,
-        "helpful_votes": 0
-      },
-      {
-        "id": "1222569297",
-        "rating": 5,
-        "title": "Always great products",
-        "text": "Happy that Petbarn always supply the products you can trust and know that can suit all breeds and suitable for any pets with special needs",
-        "author": "David",
-        "location": "Sydney",
-        "date": "2026-06-22T02:48:48.000+00:00",
-        "recommended": true,
-        "verified_purchase": true,
-        "helpful_votes": 0
-      },
-      {
-        "id": "394004620",
-        "rating": 5,
-        "title": "Works for digestive issue",
-        "text": "I tried the Salmon flavor for my 16 year old cat that is having some digestive problems. I did not want to get the type of food that bulks up her poo, I just needed a sensitive food that was easy to digest. This seems to be working really great so far. She is eating everyday with no bloat or flare-ups. And she doesn't like chicken, so the salmon flavor makes her very happy to eat it.",
-        "author": "Suzanne",
-        "location": "Oregon",
-        "date": "2026-06-17T23:33:15.000+00:00",
-        "recommended": null,
-        "verified_purchase": true,
-        "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:51.544698+00:00"
+    "review_stats": {
+      "avg_rating": 4.24,
+      "review_count": 454,
+      "pct_recommend": 84,
+      "rating_histogram": {
+        "5": 320,
+        "1": 61,
+        "4": 52,
+        "3": 15,
+        "2": 6
+      },
+      "secondary_ratings": {
+        "Quality": 4.89,
+        "Petsatisfaction": 4.94,
+        "Value": 4.47
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:50.742151+00:00"
   },
   {
     "id": "11734",
@@ -1553,6 +1687,12 @@
     "brand": "KONG",
     "category": "Dog Toy",
     "description": "The KONG Classic is the gold standard of dog toys and has become the staple for dogs around the world for over forty years. Offering enrichment by helping satisfy dogs' instinctual needs, the KONG Classic's unique natural red rubber formula is ultra-durable with an erratic bounce that is ideal for dogs that like to chew while also fulfilling a dog's need to play. Want to extend play time? Be sure to stuff with tempting bits of kibble and entice with a dash of peanut butter.\r\n\r\nHelps to solve:\r\n  • Weight Management\r\n  • Crate Training\r\n  • Digging & Barking\r\n  • Boredom\r\n  • Separation Anxiety\r\n  • Teething\r\n  • Chewing \r\n\r\nStuffing a KONG is easy. You can stuff anything that is safe for your dog to eat (in healthy amounts) into their KONG. For an added challenge, freeze KONG for 4-6 hours before giving to your dog. Make sure to top off the KONG with treats like Peanut Butter, so your yummy ingredients do not fall out!\r\n\r\nProduct Sizing:\r\nSmall- 4.45 x 4.45cm (up to 9 kgs)\r\nMedium- 10.16 x 5.72cm (7-16 kgs)\r\nLarge- 13.97 x 6.99cm (13-30 kgs)\r\nXLarge- 13.97 x 8.89cm (27-41 kgs)\r\nXXLarge- 15.24 x 10.16cm (38+ kgs)",
+    "specs": {
+      "Toy Type": "Interactive, Treat Toys",
+      "Advice Care": "CARE: Soak in warm water with dish soap to loosen leftovers. Use bottle brush or old toothbrush to remove stubborn bits inside, rinse. Or, wash in top rack of dishwasher (skip the heated dry cycle and do not put TPR toys in the dishwasher). u003cbru003er u003cbru003eu003cbru003er CONTENT: Rubber (Natural)u003cbru003er u003cbru003eu003cbru003er CAUTION: Supervised use only. Remove all packaging. Discontinue use if damaged. Power chewers: Increase one or two sizes or try KONG Extreme.",
+      "Material": "Rubber",
+      "Colour": "Red"
+    },
     "size": "Small",
     "url": "https://www.petbarn.com.au/p/kong-dog-classic-toy/11734",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/2/12918_11735_1_y_kong-dog-classic-toy_4.jpg?optimize=medium&fit=bounds&height=120&width=120",
@@ -1803,7 +1943,22 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:53.656185+00:00"
+    "review_stats": {
+      "avg_rating": 4.67,
+      "review_count": 63,
+      "pct_recommend": 96,
+      "rating_histogram": {
+        "5": 51,
+        "4": 9,
+        "1": 3
+      },
+      "secondary_ratings": {
+        "Value": 4.62,
+        "Petsatisfaction": 4.8,
+        "Quality": 4.78
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:53.196877+00:00"
   },
   {
     "id": "117874",
@@ -1811,14 +1966,20 @@
     "brand": "BREEDERS CHOICE",
     "category": "Cat Litter",
     "description": "Breeders Choice Cat Litter Pellets are superior cat litter made from 99% recycled paper with no additives or chemicals. Acts as a natural odour control, these cat litter pellets are highly absorbent, biodegradable and last long, proven to be environmentally friendly. They are also lightweight and easy to handle which also contribute in reducing transport emission. Comes with easy pour sprout, which make them easier to lift, carry and use. Loyal pet owners, breeders and veterinarians agree that other litters are simply \"left in the dust!\" Breeders Choice Cat Litter is suitable for all cat breeds. The easiest choice for all cat owners.\r\n\r\nIf your pet does not readily accept the new pellets, sprinkle some over existing litter, & increase new pellets daily.\r\n\r\nFor best results, remove waste (solid and urine) regularly & stir pellets to aerate. Top up with fresh pellets as needed, & completely replace at least once a week.\r\n\r\nWaste can be used as a surface mulch. Breeders Choice is a registered trademarks of FibreCycle Pty Ltd/ the company originally collected and processed paper and cardboard for paper mills. This company's original technology and process was refined to create a uniquely formulated pelleted litter which is made from 99% recycled paper, with no additives or chemicals, and which exceeds the properties of traditional products. Product launches have demonstrated an overwhelming acceptance of this recycled paper product. This support from pet owners, breeders, veterinarians, pet shops and supermarket chains, has seen FibreCycle evolve from a local Australian business to a worldwide success.\r\n\r\n    •  Natural Odour Control\r\n    •  Recycled Paper Pellets - Natural Cellulose Fiber With No Additives or Chemicals\r\n    •  Highly Absorbent - Superior Performance\r\n    •  Virtually Dust-Free - Reduces Tracking and Will Not Mark Floors\r\n    •  Lightweight - Easy to Handle",
+    "specs": {
+      "Litter Type": "Eco-Friendly",
+      "Litter Features": "Eco-friendly, Non-clumping",
+      "Litter Material": "Recycled paper",
+      "Litter Environment": "environmentally-friendly"
+    },
     "size": "30L",
     "url": "https://www.petbarn.com.au/p/breeders-choice-cat-litter/117874",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/1/117874_BC_CAT_LITT_30L_1_updated_resized.jpg?optimize=medium&fit=bounds&height=120&width=120",
     "price_regular_aud": 38.0,
     "price_member_aud": 32.5,
     "currency": "AUD",
-    "rating_value": 4.7283,
-    "rating_count": 1060,
+    "rating_value": 4.7286,
+    "rating_count": 1061,
     "reviews": [
       {
         "id": "1141816980",
@@ -2061,7 +2222,24 @@
         "helpful_votes": 1
       }
     ],
-    "scraped_at": "2026-08-21T11:53:56.598756+00:00"
+    "review_stats": {
+      "avg_rating": 4.69,
+      "review_count": 418,
+      "pct_recommend": 96,
+      "rating_histogram": {
+        "5": 347,
+        "4": 38,
+        "3": 19,
+        "1": 11,
+        "2": 3
+      },
+      "secondary_ratings": {
+        "Petsatisfaction": 4.75,
+        "Value": 4.52,
+        "Quality": 4.77
+      }
+    },
+    "scraped_at": "2026-08-22T16:53:57.602344+00:00"
   },
   {
     "id": "142952",
@@ -2069,14 +2247,21 @@
     "brand": "Greenies",
     "category": "Cat Treat",
     "description": "Start an oral care routine with feline GREENIES Dental Cat Treats designed to support the four areas veterinarians check most; plaque, tartar, gums, and breath. \r\n\r\nOne treat a day is part of your cat's daily routine to experience the amazing effect of clean teeth and fresh breath. With a delicious Oven Roasted Chicken flavour, these crunchy dental treats have a unique design that works like a toothbrush to clean down to the gumline and help tackle bad breath. These treats are made with natural ingredients plus vitamins, minerals and other nutrients, to support your cat's dental health. With less than 2 calories per cat dental treat, GREENIES Dental Cat Treats allow you to treat with confidence. You'll look forward to happy purrs of joy as your feline enjoys the irresistible taste making daily dental care a purr-fect experience.",
+    "specs": {
+      "Treat Type": "Dental, Healthy",
+      "Advice Care": "Feline Greenies Dental Treats are formulated for cats 1 year of age or older. For a healthy dental benefit, feed a 10 lb adult cat 8 treats, two times per day in conjunction with your cat's regular diet. Adjust the amount of main meal to compensate for calories delivered by treats. Always monitor your pet while feeding treats. Provide fresh drinking water at all times and see your veterinarian regularly. To help maintain freshness, we recommend sealing the bag tightly and storing in a cool, dry location.",
+      "Breed": "All Breeds",
+      "Feeding Guide": "FELINE GREENIES dental treats are formulated for cats 1 year of age or older. For a healthy dental benefit, feed treats daily in conjunction with your cat's regular diet. As with any treat, adjust amount of main meal to compensate for calories delivered by treats. Always monitor your pet while feeding a treat. Provide fresh drinking water at all times and see your veterinarian regularly. To help maintain freshness, we recommend sealing the bag tightly and storing in a cool, dry location. For the best dental benefit, feed a 10 lb adult cat 8 treats, two times per day. Adjust amount of main meal to compensate for calories delivered by treats. Always monitor your pet while feeding treats. Provide fresh drinking water at all times.",
+      "Health Condition Dietary": "We designed FELINE GREENIES Dental Treats to deliver essential oral care benefits and a taste your cat will love. IRRESISTIBLY TASTY. INCREDIBLY POWERFUL. Feed daily for your cat to experience the amazing effect of CLEAN TEETH, FRESH BREATH, AND DELICIOUS FLAVOR."
+    },
     "size": "277g",
     "url": "https://www.petbarn.com.au/p/greenies-roast-chicken-cat-treat/142952",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/4/142952_642863111327_1_GREENIES_Feline_Oven_Roasted_Cat_Treats_Chicken_277g_1.png?optimize=medium&fit=bounds&height=120&width=120",
     "price_regular_aud": 42.0,
     "price_member_aud": 30.0,
     "currency": "AUD",
-    "rating_value": 4.7417,
-    "rating_count": 939,
+    "rating_value": 4.737,
+    "rating_count": 905,
     "reviews": [
       {
         "id": "1157597163",
@@ -2319,7 +2504,24 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:53:58.821329+00:00"
+    "review_stats": {
+      "avg_rating": 4.7,
+      "review_count": 655,
+      "pct_recommend": 96,
+      "rating_histogram": {
+        "5": 533,
+        "4": 77,
+        "3": 25,
+        "1": 12,
+        "2": 8
+      },
+      "secondary_ratings": {
+        "Petsatisfaction": 4.9,
+        "Quality": 4.89,
+        "Value": 4.49
+      }
+    },
+    "scraped_at": "2026-08-22T16:54:00.468881+00:00"
   },
   {
     "id": "142511",
@@ -2327,14 +2529,21 @@
     "brand": "Leaps & Bounds",
     "category": "Dog Treat",
     "description": "At Leaps & Bounds we love dogs!\n\nWe know that your dog is not just a pet but a part of your family and sometimes they deserve a little something extra. Treat your furry friend with these Salmon with Pumpkin Jerky treats that will make their mouths water and their tails wag.\n\nFeatures & Benefits:\n  • \tMade with real meat\n  • \tTreat or reward\n  • \tNatural ingredients\n  • \tNo artificial colours or flavours",
+    "specs": {
+      "Treat Type": "Meaty",
+      "Advice Care": "Store in a dry, cool place away from direct sunlight.r CAUTION: Always supervise your dog to ensure your pet chews the treat into smaller pieces before swallowing. If treat is consumed rapidly or in large chunks, there is a danger of choking or gastrointestinal blockage.",
+      "Breed": "All Breeds",
+      "Feeding Guide": "For whenever they have been a good dog!r Leaps u0026amp; Bounds jerky treats are intended for supplementary feeding only.",
+      "Health Condition Dietary": "Natural dog treats, suitable for all sized dogs."
+    },
     "size": "180g",
     "url": "https://www.petbarn.com.au/p/leaps-bounds-salmon-with-pumpkin-dog-jerky/142511",
     "image": "https://www.petbarn.com.au/media/catalog/product/1/4/142511_700x700.jpg?optimize=medium&fit=bounds&height=120&width=120",
     "price_regular_aud": 14.0,
     "price_member_aud": null,
     "currency": "AUD",
-    "rating_value": 4.6604,
-    "rating_count": 53,
+    "rating_value": 4.6667,
+    "rating_count": 54,
     "reviews": [
       {
         "id": "1217659473",
@@ -2577,6 +2786,21 @@
         "helpful_votes": 0
       }
     ],
-    "scraped_at": "2026-08-21T11:54:01.418299+00:00"
+    "review_stats": {
+      "avg_rating": 4.58,
+      "review_count": 24,
+      "pct_recommend": 95,
+      "rating_histogram": {
+        "5": 20,
+        "1": 2,
+        "4": 2
+      },
+      "secondary_ratings": {
+        "Quality": 4.7,
+        "Value": 4.48,
+        "Petsatisfaction": 4.81
+      }
+    },
+    "scraped_at": "2026-08-22T16:54:03.125340+00:00"
   }
 ]

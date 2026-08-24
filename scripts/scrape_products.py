@@ -43,14 +43,35 @@ REVIEW_LIMIT = 20
 DELAY_BETWEEN_REQUESTS_SECONDS = 1.5
 
 
+def _load_existing_cache() -> dict[str, dict]:
+    """Load the current cache keyed by product id, for fallback on scrape failure."""
+    if not OUTPUT_PATH.exists():
+        return {}
+    try:
+        existing = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+    return {p["id"]: p for p in existing if "id" in p}
+
+
 def main() -> None:
+    previous_by_id = _load_existing_cache()
     products = []
+    failures = 0
+
     for i, url in enumerate(PRODUCT_URLS, start=1):
         print(f"[{i}/{len(PRODUCT_URLS)}] Scraping {url}")
         try:
             product = scrape_product(url, review_limit=REVIEW_LIMIT)
         except Exception as exc:  # noqa: BLE001 - keep ingesting on per-product failure
-            print(f"  FAILED: {exc}")
+            failures += 1
+            product_id = url.rstrip("/").rsplit("/", 1)[-1]
+            stale = previous_by_id.get(product_id)
+            if stale is not None:
+                print(f"  FAILED: {exc} - keeping previous cached entry for {product_id}")
+                products.append(stale)
+            else:
+                print(f"  FAILED: {exc} - no previous cache entry to fall back to, skipping")
             continue
 
         print(
@@ -71,7 +92,7 @@ def main() -> None:
     OUTPUT_PATH.write_text(
         json.dumps(products, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    print(f"\nWrote {len(products)} products to {OUTPUT_PATH}")
+    print(f"\nWrote {len(products)} products to {OUTPUT_PATH} ({failures} fell back to stale cache)")
 
 
 if __name__ == "__main__":

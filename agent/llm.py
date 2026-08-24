@@ -3,15 +3,23 @@
 from __future__ import annotations
 
 import json
+import time
 from dataclasses import dataclass, field
 from typing import Any
 
-from openai import OpenAI
+from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
 
 from agent.tools import TOOL_SCHEMAS, call_tool
 
 DEFAULT_MODEL = "gpt-4o-mini"
 MAX_TOOL_ITERATIONS = 6
+MAX_API_ATTEMPTS = 3
+INITIAL_BACKOFF_SECONDS = 1.0
+
+FALLBACK_MESSAGE = (
+    "I'm having trouble reaching the assistant service right now (rate limit or "
+    "API error) even after a few retries. Please try again in a moment."
+)
 
 SYSTEM_PROMPT = """You are a helpful shopping assistant for Petbarn, an Australian pet \
 retailer. You answer questions about a specific, limited catalog of products using \
@@ -70,12 +78,9 @@ class Agent:
         trace: list[ToolCallTrace] = []
 
         for _ in range(MAX_TOOL_ITERATIONS):
-            response = self._client.chat.completions.create(
-                model=self._model,
-                messages=working_messages,
-                tools=TOOL_SCHEMAS,
-                tool_choice="auto",
-            )
+            response = self._create_completion(working_messages)
+            if response is None:
+                return AgentResponse(content=FALLBACK_MESSAGE, tool_calls=trace)
             choice = response.choices[0].message
 
             if not choice.tool_calls:
@@ -123,3 +128,26 @@ class Agent:
             ),
             tool_calls=trace,
         )
+
+    def _create_completion(self, working_messages: list[dict[str, Any]]):
+        """Call the Chat Completions API with exponential backoff on rate limits/API errors.
+
+        Returns None (instead of raising) once retries are exhausted, so the
+        caller can degrade to a friendly fallback message rather than crashing
+        the session.
+        """
+        delay = INITIAL_BACKOFF_SECONDS
+        for attempt in range(1, MAX_API_ATTEMPTS + 1):
+            try:
+                return self._client.chat.completions.create(
+                    model=self._model,
+                    messages=working_messages,
+                    tools=TOOL_SCHEMAS,
+                    tool_choice="auto",
+                )
+            except (RateLimitError, APIConnectionError, APIStatusError):
+                if attempt >= MAX_API_ATTEMPTS:
+                    return None
+                time.sleep(delay)
+                delay *= 2
+        return None

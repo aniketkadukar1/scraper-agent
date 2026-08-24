@@ -123,6 +123,7 @@ def get_product_details(product_name: str) -> dict[str, Any]:
         "brand": p["brand"],
         "category": p.get("category"),
         "description": p.get("description"),
+        "specs": p.get("specs") or {},
         "size": p.get("size"),
         "price_regular_aud": p.get("price_regular_aud"),
         "price_member_aud": p.get("price_member_aud"),
@@ -143,23 +144,32 @@ def get_product_reviews(product_name: str, max_reviews: int = 8) -> dict[str, An
     max_reviews = max(1, min(max_reviews or 8, len(all_reviews) or 1, 20))
     reviews = all_reviews[:max_reviews]
 
-    recommended_count = sum(1 for r in all_reviews if r.get("recommended") is True)
-    rated_recommend = [r for r in all_reviews if r.get("recommended") is not None]
-    recommend_pct = (
-        round(100 * recommended_count / len(rated_recommend)) if rated_recommend else None
-    )
+    # review_stats comes from Bazaarvoice's aggregate stats for the full
+    # review population; fall back to a stat computed from the cached
+    # sample if an older cache entry predates that field.
+    stats = p.get("review_stats")
+    if not stats:
+        recommended_count = sum(1 for r in all_reviews if r.get("recommended") is True)
+        rated_recommend = [r for r in all_reviews if r.get("recommended") is not None]
+        stats = {
+            "avg_rating": p.get("rating_value"),
+            "review_count": p.get("rating_count"),
+            "pct_recommend": (
+                round(100 * recommended_count / len(rated_recommend)) if rated_recommend else None
+            ),
+            "rating_histogram": {},
+            "secondary_ratings": {},
+        }
 
     return {
         "name": p["name"],
         "brand": p["brand"],
-        "overall_rating": p.get("rating_value"),
-        "overall_rating_count": p.get("rating_count"),
+        "stats": stats,
         "note": (
-            f"overall_rating/overall_rating_count reflect all reviews on Petbarn; "
-            f"the {len(reviews)} reviews below are a sample of the most helpful ones."
+            f"stats reflects all reviews on Petbarn; the {len(reviews)} reviews "
+            "below are a sample of the most helpful ones."
         ),
         "sample_size": len(all_reviews),
-        "pct_reviewers_recommend_in_sample": recommend_pct,
         "reviews": [
             {
                 "rating": r.get("rating"),
@@ -185,12 +195,62 @@ _DISPATCH = {
     "list_products": lambda args: list_products(),
 }
 
+_SCHEMA_BY_NAME = {t["function"]["name"]: t["function"]["parameters"] for t in TOOL_SCHEMAS}
+_JSON_TYPE_TO_PYTHON: dict[str, type | tuple[type, ...]] = {
+    "string": str,
+    "integer": int,
+    "number": (int, float),
+    "boolean": bool,
+    "object": dict,
+    "array": list,
+}
+
+
+def _validate_arguments(name: str, arguments: dict[str, Any]) -> str | None:
+    """Validate ``arguments`` against the tool's declared JSON schema.
+
+    Returns a human-readable validation error, or None if the arguments are
+    well-formed. Called before dispatch so a malformed tool call from the
+    model comes back as a clear error it can react to, rather than an
+    uncaught exception.
+    """
+    schema = _SCHEMA_BY_NAME.get(name)
+    if schema is None:
+        return None
+    if not isinstance(arguments, dict):
+        return "arguments must be a JSON object"
+
+    for required_name in schema.get("required", []):
+        if required_name not in arguments:
+            return f"missing required argument: {required_name!r}"
+
+    properties = schema.get("properties", {})
+    for arg_name, arg_value in arguments.items():
+        prop_schema = properties.get(arg_name)
+        if prop_schema is None or arg_value is None:
+            continue
+        expected_type = _JSON_TYPE_TO_PYTHON.get(prop_schema.get("type"))
+        if expected_type is not None and not isinstance(arg_value, expected_type):
+            return (
+                f"argument {arg_name!r} should be of type "
+                f"{prop_schema['type']!r}, got {type(arg_value).__name__}"
+            )
+    return None
+
 
 def call_tool(name: str, arguments: dict[str, Any]) -> dict[str, Any]:
     """Execute a tool by name with the given arguments, returning a JSON-safe dict."""
     handler = _DISPATCH.get(name)
     if handler is None:
         return {"error": "unknown_tool", "message": f"No such tool: {name}"}
+
+    validation_error = _validate_arguments(name, arguments)
+    if validation_error:
+        return {
+            "error": "invalid_arguments",
+            "message": f"Arguments failed schema validation: {validation_error}",
+        }
+
     try:
         return handler(arguments)
     except TypeError as exc:
