@@ -15,7 +15,7 @@ uv run streamlit run app.py
 Open the printed local URL (defaults to http://localhost:8501).
 
 Two optional settings (env var or Streamlit secret, both have defaults):
-`MODEL_NAME` (defaults to `gpt-4o-mini`) and `CACHE_PATH` (defaults to
+`MODEL_NAME` (defaults to `gpt-5.4-nano-2026-03-17`) and `CACHE_PATH` (defaults to
 `data/products.json`) — see `.env.example`.
 
 ## Running with Docker

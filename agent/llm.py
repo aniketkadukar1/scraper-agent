@@ -11,7 +11,7 @@ from openai import APIConnectionError, APIStatusError, OpenAI, RateLimitError
 
 from agent.tools import TOOL_SCHEMAS, call_tool
 
-DEFAULT_MODEL = "gpt-4o-mini"
+DEFAULT_MODEL = "gpt-5.4-nano-2026-03-17"
 MAX_TOOL_ITERATIONS = 6
 MAX_API_ATTEMPTS = 3
 INITIAL_BACKOFF_SECONDS = 1.0
