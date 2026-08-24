@@ -1,9 +1,33 @@
-.venv
+# Git
+.git
+.gitignore
+
+# Python bytecode & caches
 __pycache__
 **/__pycache__
+*.py[cod]
 .pytest_cache
-.git
+.ruff_cache
+.mypy_cache
+
+# Virtual environment (rebuilt fresh inside the image via `uv sync`)
+.venv
+
+# Secrets / local env
 .env
-.claude
-tests
 .streamlit/secrets.toml
+
+# Editor / IDE / OS cruft
+.claude
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Not needed at runtime
+tests
+README.md
+
+# Docker meta files
+Dockerfile
+.dockerignore
